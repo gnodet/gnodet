@@ -53,7 +53,9 @@ jobs:
 
           # Notable contributions (with per-repo detail)
           plugin_notable: yes
+          plugin_notable_filter: "commits.user > 200"
           plugin_notable_indepth: yes
+          plugin_notable_skipped: apache/maven-parent
           plugin_notable_repositories: yes
 
           # Featured repositories: apache/camel and apache/maven
