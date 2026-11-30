@@ -1,4 +1,4 @@
-# Visit https://github.com/lowlighter/metrics/blob/master/action.yml for full reference
+# Visit https://github.com/mjun0812/github-metrics for full reference
 name: Metrics
 on:
   # Schedule updates (each hour)
@@ -18,15 +18,27 @@ jobs:
           # Options
           user: gnodet
           template: classic
-          base: header, activity, community, repositories, metadata
-          config_timezone: Europe/Paris
           combined: "yes"
+          config_timezone: Europe/Paris
+
+          # Base sections (replaces legacy `base:` parameter)
+          chrome_header: "yes"
+          chrome_activity: "yes"
+          chrome_community: "yes"
+          chrome_repositories: "yes"
+          chrome_metadata: "yes"
+
+          # Achievements
           plugin_achievements: yes
           plugin_achievements_display: detailed
           plugin_achievements_secrets: yes
           plugin_achievements_threshold: C
+
+          # Isometric calendar
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
+
+          # Languages
           plugin_languages: yes
           plugin_languages_categories: markup, programming
           plugin_languages_colors: github
@@ -38,11 +50,18 @@ jobs:
           plugin_languages_threshold: 0%
           plugin_languages_indepth: yes
           plugin_languages_other: yes
+
+          # Notable contributions (with per-repo detail)
           plugin_notable: yes
+          plugin_notable_indepth: yes
+          plugin_notable_repositories: yes
+
+          # Featured repositories: apache/camel and apache/maven
           plugin_repositories: yes
           plugin_repositories_featured: apache/camel, apache/maven
+
+          # People (followers/following)
           plugin_people: yes
           plugin_people_limit: 24
           plugin_people_size: 28
           plugin_people_types: followers, following
-          
