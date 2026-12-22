@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1348" viewBox="0 0 480 1348" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1190" viewBox="0 0 480 1190" class="">
   <defs>
     <style/>
   </defs>
   <style>
-    svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}.octicon{width:16px;height:16px}.row{display:flex;flex-wrap:wrap}.repo-badges .badge.language::before{content:&#34;&#34;;display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:50%;background-color:var(--lang-color,#959da5)}.avatar{border-radius:50%;margin:0 6px}.organization.contributions{margin:0 8px;flex-wrap:wrap}.contribution.organization{display:flex;align-items:center;border:1px solid #959da5;border-radius:6px;padding:2px 6px;padding-left:0;margin:2px;font-size:12px;background-color:#959da520}.contribution .gauge-base,.contribution .gauge-arc{stroke:currentColor;stroke-width:4}.contribution .gauge text{fill:currentColor;font-size:11px}.contribution .gauge{margin:0 4px;color:inherit}.contribution .icon{fill:currentColor;width:10px;height:10px;margin-left:2px;color:inherit;filter:brightness(.5)}.contribution.organization .avatar{margin:0 4px}.gauge{stroke-linecap:round;fill:none}.gauge-base,.gauge-arc{stroke:currentColor;stroke-width:10}.gauge-base{stroke-opacity:.2}.gauge-arc{fill:none;stroke-dashoffset:0;animation-delay:250ms;animation:animation-gauge 1s ease forwards}.gauge text{fill:currentColor;font-size:40px;font-family:monospace;text-anchor:middle;font-weight:600}@keyframes animation-gauge{from{stroke-dasharray:0 329}}.achievement{display:flex;margin:4px 0}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}#metrics-end{width:100%}
+    svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}.octicon{width:16px;height:16px}.repo-badges .badge.language::before{content:&#34;&#34;;display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:50%;background-color:var(--lang-color,#959da5)}.avatar{border-radius:50%;margin:0 6px}@keyframes animation-gauge{from{stroke-dasharray:0 329}}.achievement{display:flex;margin:4px 0}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}#metrics-end{width:100%}
   </style>
   <style/>
   <g transform="translate(0,0)">
@@ -49,7 +49,7 @@
             <rect class="day" fill="#9be9a8" x="403" y="38" width="11" height="11" rx="2" ry="2"/>
             <rect class="day" fill="#30a14e" x="418" y="38" width="11" height="11" rx="2" ry="2"/>
             <rect class="day" fill="#216e39" x="433" y="38" width="11" height="11" rx="2" ry="2"/>
-            <rect class="day" fill="#9be9a8" x="448" y="38" width="11" height="11" rx="2" ry="2"/>
+            <rect class="day" fill="#40c463" x="448" y="38" width="11" height="11" rx="2" ry="2"/>
           </g>
           <g transform="translate(253,56)" fill="#959da5">
             <svg width="16" height="16" viewBox="0 0 16 16" class="octicon">
@@ -105,7 +105,7 @@
           </svg>
         </g>
         <text x="37" y="102" font-size="14" fill="#777777">
-          403 Issues opened
+          405 Issues opened
         </text>
         <g transform="translate(13,110)" fill="#959da5">
           <svg viewBox="0 0 16 16" width="16" height="16">
@@ -283,10 +283,10 @@
           </text>
           <rect x="211" y="36" width="35" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
           <text x="228" y="47" font-size="10" fill="#EB355E" text-anchor="middle">
-            2740
+            2742
           </text>
           <text x="52" y="62" font-size="12" fill="#666666">
-            Opened 2740 pull requests
+            Opened 2742 pull requests
           </text>
         </g>
         <g class="achievement s" data-rank="S" data-icon="code">
@@ -1520,10 +1520,10 @@
                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.03 0,2.03 z"/>
                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.03 1.7,3.03 z"/>
               </g>
-              <g transform="translate(-3.40, 7.75)">
+              <g transform="translate(-3.40, 7.56)">
                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.25 0,1.25 z"/>
-                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.25 1.7,2.25 z"/>
+                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.44 0,1.44 z"/>
+                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.44 1.7,2.44 z"/>
               </g>
               <g transform="translate(-5.10, 9.00)">
                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1594,7 +1594,7 @@
           </svg>
         </g>
         <text x="277" y="158" font-size="14" fill="#777777">
-          Average per day at ~31.86
+          Average per day at ~31.89
         </text>
       </svg>
     </g>
@@ -1823,322 +1823,14 @@
       </svg>
     </g>
   </g>
-  <g transform="translate(0,1156)" class="plugin-notable" data-plugin="notable">
-    <g data-section="notable">
-      <svg width="100%" height="158" viewBox="0 0 480 158">
-        <g transform="translate(13,9)" fill="#959da5">
-          <svg viewBox="0 0 16 16" width="16" height="16">
-            <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
-          </svg>
-        </g>
-        <text x="37" y="22" font-size="16" fill="#0366d6">
-          Notable contributions
-        </text>
-        <g class="row organization contributions">
-          <g class="organization contribution  " transform="translate(8,30)">
-            <rect x="0" y="0" width="239" height="22" rx="6" ry="6" fill="#959DA5" fill-opacity="0.125" stroke="#959DA5" stroke-width="1"/>
-            <defs>
-              <clipPath id="notable-0">
-                <rect x="5" y="3" width="16" height="16" rx="2" ry="2"/>
-              </clipPath>
-            </defs>
-            <image class="avatar" href="data:image/png;base64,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" x="5" y="3" width="16" height="16" clip-path="url(#notable-0)"/>
-            <text x="25" y="15" font-size="12" fill="#777777">
-              @apache/camel
-            </text>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="128" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                89268
-              </text>
-            </svg>
-            <g transform="translate(150,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="164" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="174.46600904233455 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                6.5k
-              </text>
-            </svg>
-            <g transform="translate(186,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="200" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="264.1197551364346 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                32392
-              </text>
-            </svg>
-            <g transform="translate(222,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
-              </svg>
-            </g>
-          </g>
-          <g class="organization contribution  " transform="translate(8,56)">
-            <rect x="0" y="0" width="329" height="22" rx="6" ry="6" fill="#959DA5" fill-opacity="0.125" stroke="#959DA5" stroke-width="1"/>
-            <defs>
-              <clipPath id="notable-1">
-                <rect x="5" y="3" width="16" height="16" rx="2" ry="2"/>
-              </clipPath>
-            </defs>
-            <image class="avatar" href="data:image/png;base64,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" x="5" y="3" width="16" height="16" clip-path="url(#notable-1)"/>
-            <text x="25" y="15" font-size="12" fill="#777777">
-              @apache/maven-release
-            </text>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="182" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                1353
-              </text>
-            </svg>
-            <g transform="translate(204,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="218" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="3.4887792848335386 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                129
-              </text>
-            </svg>
-            <g transform="translate(240,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="254" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="33.98870056497175 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                1152
-              </text>
-            </svg>
-            <g transform="translate(276,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
-                <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="290" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="3.318620040149694 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                407
-              </text>
-            </svg>
-            <g transform="translate(312,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
-              </svg>
-            </g>
-          </g>
-          <g class="organization contribution  " transform="translate(8,82)">
-            <rect x="0" y="0" width="305" height="22" rx="6" ry="6" fill="#959DA5" fill-opacity="0.125" stroke="#959DA5" stroke-width="1"/>
-            <defs>
-              <clipPath id="notable-2">
-                <rect x="5" y="3" width="16" height="16" rx="2" ry="2"/>
-              </clipPath>
-            </defs>
-            <image class="avatar" href="data:image/png;base64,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" x="5" y="3" width="16" height="16" clip-path="url(#notable-2)"/>
-            <text x="25" y="15" font-size="12" fill="#777777">
-              @apache/maven-site
-            </text>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="158" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                5870
-              </text>
-            </svg>
-            <g transform="translate(180,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="194" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="3.2453760789149197 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                120
-              </text>
-            </svg>
-            <g transform="translate(216,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="230" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="16.905838041431263 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                573
-              </text>
-            </svg>
-            <g transform="translate(252,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
-                <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="266" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="10.600014870257008 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                1300
-              </text>
-            </svg>
-            <g transform="translate(288,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
-              </svg>
-            </g>
-          </g>
-          <g class="organization contribution  " transform="translate(8,108)">
-            <rect x="0" y="0" width="280" height="22" rx="6" ry="6" fill="#959DA5" fill-opacity="0.125" stroke="#959DA5" stroke-width="1"/>
-            <defs>
-              <clipPath id="notable-3">
-                <rect x="5" y="3" width="16" height="16" rx="2" ry="2"/>
-              </clipPath>
-            </defs>
-            <image class="avatar" href="data:image/png;base64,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" x="5" y="3" width="16" height="16" clip-path="url(#notable-3)"/>
-            <text x="25" y="15" font-size="12" fill="#777777">
-              @apache/maven
-            </text>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="133" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                16850
-              </text>
-            </svg>
-            <g transform="translate(155,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="169" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="146.09601315248665 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                5.4k
-              </text>
-            </svg>
-            <g transform="translate(191,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="205" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="261.67168863779034 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                8869
-              </text>
-            </svg>
-            <g transform="translate(227,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
-                <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="241" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="44.58529331581947 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                5468
-              </text>
-            </svg>
-            <g transform="translate(263,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
-              </svg>
-            </g>
-          </g>
-          <g class="organization contribution  " transform="translate(8,134)">
-            <rect x="0" y="0" width="354" height="22" rx="6" ry="6" fill="#959DA5" fill-opacity="0.125" stroke="#959DA5" stroke-width="1"/>
-            <defs>
-              <clipPath id="notable-4">
-                <rect x="5" y="3" width="16" height="16" rx="2" ry="2"/>
-              </clipPath>
-            </defs>
-            <image class="avatar" href="data:image/png;base64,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" x="5" y="3" width="16" height="16" clip-path="url(#notable-4)"/>
-            <text x="25" y="15" font-size="12" fill="#777777">
-              @apache/maven-plugin-tools
-            </text>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="207" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                1545
-              </text>
-            </svg>
-            <g transform="translate(229,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="243" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="1.703822441430333 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                63
-              </text>
-            </svg>
-            <g transform="translate(265,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="279" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="16.433772755806654 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                557
-              </text>
-            </svg>
-            <g transform="translate(301,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
-                <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
-              </svg>
-            </g>
-            <svg viewBox="0 0 30 30" width="16" height="16" x="315" y="3" class="gauge">
-              <circle class="gauge-base" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-opacity="0.2" stroke-linecap="round"/>
-              <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" fill="none" stroke="#777777" stroke-width="4" stroke-linecap="round" stroke-dasharray="6.376316637339216 329"/>
-              <text x="15" y="15" dominant-baseline="central" text-anchor="middle" font-size="11" fill="#777777">
-                782
-              </text>
-            </svg>
-            <g transform="translate(337,6) scale(0.625)" fill="#3B3B3B">
-              <svg class="icon" viewBox="0 0 16 16" width="16" height="16">
-                <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
-              </svg>
-            </g>
-          </g>
-        </g>
-      </svg>
-    </g>
-  </g>
-  <g transform="translate(0,1314)">
+  <g transform="translate(0,1156)">
     <g data-section="metadata">
       <svg width="100%" height="34" viewBox="0 0 480 34">
         <text x="474" y="18" font-size="10" fill="#666666" font-style="italic" text-anchor="end">
           These metrics include private contributions
         </text>
         <text x="474" y="31" font-size="10" fill="#666666" font-style="italic" text-anchor="end">
-          Last updated 2026-12-22T19:00:48Z (timezone Europe/Paris) with mjun0812/github-metrics@v5.0.6
+          Last updated 2026-12-22T23:47:40Z (timezone Europe/Paris) with mjun0812/github-metrics@v5.0.6
         </text>
       </svg>
     </g>
